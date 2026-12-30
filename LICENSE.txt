@@ -1,0 +1,15 @@
+ChargeFlow — مراقبة شحن البطارية
+ChargeFlow — Battery Charging Monitor for Android
+
+جميع الحقوق محفوظة لـ DesignStore © 2026
+© 2026 DesignStore. All rights reserved.
+
+هذا المستودع صفحة عرض فقط، ولا يحتوي على الشيفرة المصدرية للتطبيق ولا على ملف التثبيت.
+لا يجوز نسخ الصور أو المحتوى أو إعادة نشره أو استخدامه تجاريًا دون إذن كتابي من DesignStore.
+
+This repository is a showcase only and contains neither the app's source code nor an installable build.
+The screenshots and text may not be copied, redistributed or used commercially
+without written permission from DesignStore.
+
+تصميم وتنفيذ DesignStore · من الفكرة إلى التطبيق
+Designed & developed by DesignStore · From idea to app
