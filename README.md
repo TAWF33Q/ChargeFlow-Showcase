@@ -24,6 +24,13 @@
 <sub><i>Free download · Pro lock screen display, 19 LYD</i></sub>
 </p>
 
+## 🎬 شاهد التطبيق في 85 ثانية · Watch the video
+
+<p align="center"><a href="https://tawf33q.github.io/design-store/watch/chargeflow.html"><img src="screenshots/video-cover.jpg" alt="شاهد فيديو ChargeFlow" width="300"></a></p>
+
+<p align="center"><a href="https://tawf33q.github.io/design-store/watch/chargeflow.html"><b>▶️ تشغيل الفيديو</b></a><br>
+<sub><i>كيف تميّز الشاحن السريع من البطيء، وشاشة الشحن على القفل · Arabic voice-over</i></sub></p>
+
 ## ✨ المميزات · Features
 
 | | |
