@@ -9,7 +9,7 @@
 *See what your battery is doing: live power, current, voltage and temperature, in Arabic or English, with a night mode and no internet needed.*
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.1.2-CF7A3F?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.1.3-CF7A3F?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/Works-Offline-212938?style=for-the-badge)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
