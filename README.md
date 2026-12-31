@@ -9,7 +9,7 @@
 *See what your battery is doing: live power, current, voltage and temperature, in Arabic or English, with a night mode and no internet needed.*
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.1.1-CF7A3F?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-1.1.2-CF7A3F?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/Works-Offline-212938?style=for-the-badge)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
@@ -42,8 +42,8 @@
 
 <p align="center"><img src="screenshots/pro-lockscreen.jpg" alt="شاشة الشحن على القفل بثلاثة أشكال" width="820"></p>
 
-وصّل الشاحن والهاتف مقفل، فتظهر شاشة سوداء أنيقة وحدها، دون فتح القفل.<br>
-*Connect a charger while the phone is locked and an elegant black screen appears by itself, without unlocking it.*
+وصّل الشاحن والهاتف مقفل، أو اقفله أثناء الشحن، فتظهر شاشة سوداء أنيقة وحدها، دون فتح القفل.<br>
+*Connect a charger while the phone is locked, or lock it while charging, and an elegant black screen appears by itself, without unlocking it.*
 
 - النسبة والقدرة والجهد والتيار والحرارة، تتحدث كل ثانية. <br>*Percentage, power, voltage, current and temperature, updated every second.*
 - الوقت المتبقي حتى اكتمال الشحن. <br>*Time left until fully charged.*
